@@ -1,0 +1,218 @@
+[
+  {
+    "prefix": "abuse",
+    "lang": "en"
+  },
+  {
+    "prefix": "accounting",
+    "lang": "en"
+  },
+  {
+    "prefix": "admin",
+    "lang": "en"
+  },
+  {
+    "prefix": "administrator",
+    "lang": "en"
+  },
+  {
+    "prefix": "all",
+    "lang": "en"
+  },
+  {
+    "prefix": "billing",
+    "lang": "en"
+  },
+  {
+    "prefix": "bilgi",
+    "lang": "tr"
+  },
+  {
+    "prefix": "careers",
+    "lang": "en"
+  },
+  {
+    "prefix": "contact",
+    "lang": "en"
+  },
+  {
+    "prefix": "customerservice",
+    "lang": "en"
+  },
+  {
+    "prefix": "destek",
+    "lang": "tr"
+  },
+  {
+    "prefix": "dev",
+    "lang": "en"
+  },
+  {
+    "prefix": "devnull",
+    "lang": "en"
+  },
+  {
+    "prefix": "everyone",
+    "lang": "en"
+  },
+  {
+    "prefix": "finance",
+    "lang": "en"
+  },
+  {
+    "prefix": "help",
+    "lang": "en"
+  },
+  {
+    "prefix": "hostmaster",
+    "lang": "en"
+  },
+  {
+    "prefix": "hr",
+    "lang": "en"
+  },
+  {
+    "prefix": "ik",
+    "lang": "tr"
+  },
+  {
+    "prefix": "info",
+    "lang": "en"
+  },
+  {
+    "prefix": "investor",
+    "lang": "en"
+  },
+  {
+    "prefix": "it",
+    "lang": "en"
+  },
+  {
+    "prefix": "iletisim",
+    "lang": "tr"
+  },
+  {
+    "prefix": "jobs",
+    "lang": "en"
+  },
+  {
+    "prefix": "kariyer",
+    "lang": "tr"
+  },
+  {
+    "prefix": "legal",
+    "lang": "en"
+  },
+  {
+    "prefix": "mail",
+    "lang": "en"
+  },
+  {
+    "prefix": "mailer-daemon",
+    "lang": "en"
+  },
+  {
+    "prefix": "marketing",
+    "lang": "en"
+  },
+  {
+    "prefix": "media",
+    "lang": "en"
+  },
+  {
+    "prefix": "muhasebe",
+    "lang": "tr"
+  },
+  {
+    "prefix": "newsletter",
+    "lang": "en"
+  },
+  {
+    "prefix": "no-reply",
+    "lang": "en"
+  },
+  {
+    "prefix": "noc",
+    "lang": "en"
+  },
+  {
+    "prefix": "noreply",
+    "lang": "en"
+  },
+  {
+    "prefix": "do-not-reply",
+    "lang": "en"
+  },
+  {
+    "prefix": "donotreply",
+    "lang": "en"
+  },
+  {
+    "prefix": "office",
+    "lang": "en"
+  },
+  {
+    "prefix": "ofis",
+    "lang": "tr"
+  },
+  {
+    "prefix": "postmaster",
+    "lang": "en"
+  },
+  {
+    "prefix": "press",
+    "lang": "en"
+  },
+  {
+    "prefix": "privacy",
+    "lang": "en"
+  },
+  {
+    "prefix": "root",
+    "lang": "en"
+  },
+  {
+    "prefix": "sales",
+    "lang": "en"
+  },
+  {
+    "prefix": "satis",
+    "lang": "tr"
+  },
+  {
+    "prefix": "security",
+    "lang": "en"
+  },
+  {
+    "prefix": "spam",
+    "lang": "en"
+  },
+  {
+    "prefix": "support",
+    "lang": "en"
+  },
+  {
+    "prefix": "sysadmin",
+    "lang": "en"
+  },
+  {
+    "prefix": "team",
+    "lang": "en"
+  },
+  {
+    "prefix": "tech",
+    "lang": "en"
+  },
+  {
+    "prefix": "test",
+    "lang": "en"
+  },
+  {
+    "prefix": "webmaster",
+    "lang": "en"
+  },
+  {
+    "prefix": "www",
+    "lang": "en"
+  }
+]

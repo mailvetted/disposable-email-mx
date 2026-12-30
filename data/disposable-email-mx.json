@@ -1,0 +1,202 @@
+{
+  "match": "an address is disposable if any MX host of its domain equals a listed host or ends with '.' + a listed host",
+  "sample": "MX records of ~11,700 known disposable domains scanned on 2026-12-20; generic hosting and forwarding providers are deliberately excluded",
+  "hosts": [
+    {
+      "host": "freedomainmail.com",
+      "seen_in_sample": null
+    },
+    {
+      "host": "email.chatgpt.org.uk",
+      "seen_in_sample": 1962
+    },
+    {
+      "host": "wabblywabble.com",
+      "seen_in_sample": 386
+    },
+    {
+      "host": "wallywatts.com",
+      "seen_in_sample": 386
+    },
+    {
+      "host": "generator.email",
+      "seen_in_sample": 319
+    },
+    {
+      "host": "email.gravityengine.cc",
+      "seen_in_sample": 285
+    },
+    {
+      "host": "mail.casadorock.com",
+      "seen_in_sample": 256
+    },
+    {
+      "host": "tinyhost.shop",
+      "seen_in_sample": 243
+    },
+    {
+      "host": "emailfake.com",
+      "seen_in_sample": 211
+    },
+    {
+      "host": "email-fake.com",
+      "seen_in_sample": 25
+    },
+    {
+      "host": "vietxf.com",
+      "seen_in_sample": 158
+    },
+    {
+      "host": "beavis99.net",
+      "seen_in_sample": 93
+    },
+    {
+      "host": "beavis99.com",
+      "seen_in_sample": 93
+    },
+    {
+      "host": "mailinator.com",
+      "seen_in_sample": 87
+    },
+    {
+      "host": "erinn.biz",
+      "seen_in_sample": 81
+    },
+    {
+      "host": "tempmail.tw",
+      "seen_in_sample": 78
+    },
+    {
+      "host": "rejecthost.com",
+      "seen_in_sample": 57
+    },
+    {
+      "host": "yopmail.com",
+      "seen_in_sample": 55
+    },
+    {
+      "host": "catchservers.net",
+      "seen_in_sample": 45
+    },
+    {
+      "host": "catchservers.com",
+      "seen_in_sample": 45
+    },
+    {
+      "host": "mainnetmail.com",
+      "seen_in_sample": 40
+    },
+    {
+      "host": "tempmail.cloud",
+      "seen_in_sample": 36
+    },
+    {
+      "host": "papierkorb.me",
+      "seen_in_sample": 36
+    },
+    {
+      "host": "tempm.com",
+      "seen_in_sample": 34
+    },
+    {
+      "host": "brushemail.com",
+      "seen_in_sample": 31
+    },
+    {
+      "host": "aerospaceemail.com",
+      "seen_in_sample": 30
+    },
+    {
+      "host": "trashmail.com",
+      "seen_in_sample": 21
+    },
+    {
+      "host": "trashmail.de",
+      "seen_in_sample": 8
+    },
+    {
+      "host": "cleantempmail.com",
+      "seen_in_sample": 21
+    },
+    {
+      "host": "duckmail.sbs",
+      "seen_in_sample": 21
+    },
+    {
+      "host": "bumpemail.com",
+      "seen_in_sample": 19
+    },
+    {
+      "host": "discard.email",
+      "seen_in_sample": 16
+    },
+    {
+      "host": "nukemail.app",
+      "seen_in_sample": 14
+    },
+    {
+      "host": "smtp.mail.td",
+      "seen_in_sample": 14
+    },
+    {
+      "host": "moakt.com",
+      "seen_in_sample": 14
+    },
+    {
+      "host": "spam4.me",
+      "seen_in_sample": 12
+    },
+    {
+      "host": "spamgourmet.com",
+      "seen_in_sample": 11
+    },
+    {
+      "host": "fakemailgenerator.com",
+      "seen_in_sample": 9
+    },
+    {
+      "host": "temporary-mail.net",
+      "seen_in_sample": 8
+    },
+    {
+      "host": "burnserver.com",
+      "seen_in_sample": 8
+    },
+    {
+      "host": "unstablemail.com",
+      "seen_in_sample": 7
+    },
+    {
+      "host": "fex.plus",
+      "seen_in_sample": 8
+    },
+    {
+      "host": "catchmail.io",
+      "seen_in_sample": 7
+    },
+    {
+      "host": "10minutemail.com",
+      "seen_in_sample": 7
+    },
+    {
+      "host": "mail-temporaire.fr",
+      "seen_in_sample": 7
+    },
+    {
+      "host": "in.mail.gw",
+      "seen_in_sample": 6
+    },
+    {
+      "host": "temp-mail-pro.com",
+      "seen_in_sample": 5
+    },
+    {
+      "host": "anonymmail.net",
+      "seen_in_sample": 5
+    },
+    {
+      "host": "xgmail.bond",
+      "seen_in_sample": 5
+    }
+  ]
+}
